@@ -13,6 +13,10 @@ $data = fetch();
 //   \as_schedule_recurring_action( strtotime( 'now' ), DAY_IN_SECONDS, 'update_action', [], '', true );
 // }
 
+/*
+ * 1 * SOME_CONSTANT,
+ */
+
 // RETURNS ONE VALUE.
 function test_one() {
 }
