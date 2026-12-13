@@ -57,8 +57,8 @@ final class AllCapsCommentSniff implements Sniff {
 				continue;
 			}
 
-			// Only check lines with at least one letter.
-			if ( preg_match( '/[a-z]/i', $line ) && strtoupper( $line ) === $line ) {
+			// Only check lines with at least two uppercase words.
+			if ( preg_match_all( '/\b[A-Z]{2,}\b/', $line, $matches ) >= 2 && strtoupper( $line ) === $line ) {
 				$phpcsFile->addWarning(
 					'Avoid using all capital letters in comments.',
 					$stackPtr,

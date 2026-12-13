@@ -78,3 +78,7 @@ function test_mixed_multiline() {
  */
 function test_docblock_mixed_content() {
 }
+
+/*
+ * 1 * SOME_CONSTANT,
+ */
