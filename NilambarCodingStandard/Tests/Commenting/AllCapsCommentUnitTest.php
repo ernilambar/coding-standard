@@ -38,13 +38,13 @@ final class AllCapsCommentUnitTest extends AbstractSniffUnitTest {
 		return array(
 			3  => 1,
 			6  => 1,
+			16 => 1,
 			20 => 1,
-			24 => 1,
-			26 => 1,
-			29 => 1,
-			35 => 1,
-			36 => 1,
-			71 => 1,
+			22 => 1,
+			25 => 1,
+			31 => 1,
+			32 => 1,
+			67 => 1,
 		);
 	}
 
